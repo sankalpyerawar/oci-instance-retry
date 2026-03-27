@@ -1,0 +1,11 @@
+{
+  "compartment_id": "<your-compartment-ocid>",
+  "subnet_id": "<your-subnet-ocid>",
+  "image_id": "<your-image-ocid>",
+  "ssh_key_path": "~/.ssh/id_rsa.pub",
+  "instance_name": "my-instance",
+  "shape": "VM.Standard.A1.Flex",
+  "ocpus": 4,
+  "memory_gb": 24,
+  "retry_interval": 300
+}
